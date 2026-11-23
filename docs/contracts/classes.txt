@@ -64,3 +64,18 @@ visual-reload
 visual-fallback
 widget-partition
 widget-row
+# skills lifecycle walkthrough (spec #41)
+flow
+flow-key
+flow-detail
+flow-row
+flow-row-label
+flow-nodes
+flow-node
+flow-node-name
+flow-node-tag
+flow-tag
+type-you
+type-pocock
+type-ours
+is-skipped

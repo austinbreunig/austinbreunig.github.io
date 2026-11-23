@@ -61,6 +61,7 @@ Dark forest-green page, sand text, ochre accent, IBM Plex type.
 | `--muted` | `#a9b39c` | small and secondary text |
 | `--accent` | `#d9a441` | links, buttons, section names |
 | `--accent2` | `#9fb88a` | labels, picture gradient |
+| `--accent3` | `#8fb4d9` | "Our skill" tag on the skills page walkthrough |
 | `--line` | `#4a5946` | borders |
 
 - Headings: IBM Plex Serif, weight 600. Body: IBM Plex Mono, about 0.92rem, line height 1.6.
@@ -116,7 +117,7 @@ Scripts: only inline on `plumber.html` and `skills.html` (hand-written, no libra
 | `conservation-dashboard` | The Dashboard, The Pipeline, Monthly Refresh, Architectural Decisions, Status | 2 screenshots; visual slots `layers-to-scores`, `monthly-refresh`. Live dashboard linked, never embedded; moose sightings are synthetic, the other six layers are real. |
 | `maply` | Two canvases, Draw then export, Python to map, How it's built, Status | 3 screenshots; visual slots `python-to-map`, `how-its-built`. Status says Alpha and `MaplyCanvas` has no CRS. |
 | `plumber` | The idea, A pipeline in 12 lines, Same code new strategy, Check before you run, Built with plumber, Next | Three inline widgets (clickable pipeline, `local`/`localmp` switch, check playground) and 2 screenshots. No guided visual. Plain status line and PyPI link. |
-| `skills` | The cycle, Human step vs agent step, How it wires Matt Pocock's skills, Lifecycle, Productivity, Human, What it built, Status | The clickable strip (inline JS) is its only visual; 2 screenshots. |
+| `skills` | The cycle, Human step vs agent step, How it wires Matt Pocock's skills, Lifecycle, Productivity, Human, What it built, Status | The lifecycle walkthrough (inline JS) is its only visual: two scenario buttons, one graph of every step with step types in color, and a detail panel per step (spec #41). Example projects are made up. 2 screenshots. |
 
 Open words (stand-ins): conservation-dashboard free block and Status; maply free block; skills free block (two sentences); landing card thumbnails and summaries.
 

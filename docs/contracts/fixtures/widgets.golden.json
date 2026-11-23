@@ -191,5 +191,72 @@
       ],
       "throws": true
     }
-  ]
+  ],
+  "pathFor": [
+    {
+      "in": "feature",
+      "out": [
+        "start:you:lit",
+        "grill:pocock:lit",
+        "map-main:pocock:skip",
+        "map-tracer:pocock:skip",
+        "block:ours:skip",
+        "walk:pocock:skip",
+        "to-spec:pocock:lit",
+        "mindful-spec:ours:lit",
+        "to-tickets:pocock:lit",
+        "seam-lock:ours:lit",
+        "mindful-seams:ours:lit",
+        "spec-page:ours:lit",
+        "spec-signoff:you:lit",
+        "implement:pocock:lit",
+        "mindful-branch:ours:lit",
+        "simplify:ours:lit",
+        "pr-desc:pocock:lit",
+        "pr-page:ours:lit",
+        "pr-signoff:you:lit",
+        "ramp-plan:ours:skip",
+        "ramp-walk:pocock:skip",
+        "ramp-run:ours:skip",
+        "ramp-page:ours:skip",
+        "verdict:you:lit",
+        "retro:ours:lit"
+      ]
+    },
+    {
+      "in": "pipeline",
+      "out": [
+        "start:you:lit",
+        "grill:pocock:skip",
+        "map-main:pocock:lit",
+        "map-tracer:pocock:lit",
+        "block:ours:lit",
+        "walk:pocock:lit",
+        "to-spec:pocock:lit",
+        "mindful-spec:ours:lit",
+        "to-tickets:pocock:lit",
+        "seam-lock:ours:lit",
+        "mindful-seams:ours:lit",
+        "spec-page:ours:lit",
+        "spec-signoff:you:lit",
+        "implement:pocock:lit",
+        "mindful-branch:ours:lit",
+        "simplify:ours:lit",
+        "pr-desc:pocock:lit",
+        "pr-page:ours:lit",
+        "pr-signoff:you:lit",
+        "ramp-plan:ours:lit",
+        "ramp-walk:pocock:lit",
+        "ramp-run:ours:lit",
+        "ramp-page:ours:lit",
+        "verdict:you:lit",
+        "retro:ours:lit"
+      ]
+    },
+    {
+      "in": "nope",
+      "throws": true
+    }
+  ],
+  "pathForNote": "pathFor out: one 'id:type:lit|skip' per step in order; a step missing its type, fields, or (human steps) a stop message gets ':INCOMPLETE' added."
 }

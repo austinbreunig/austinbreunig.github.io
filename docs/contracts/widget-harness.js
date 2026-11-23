@@ -16,14 +16,14 @@ if (file.endsWith(".html")) {
   code = m.map((x) => x[1]).join("\n");
 }
 const ctx = vm.createContext({});
-vm.runInContext(code + "\nthis.__fns = {checkResult: typeof checkResult==='function'?checkResult:null, strategyRows: typeof strategyRows==='function'?strategyRows:null};", ctx);
+vm.runInContext(code + "\nthis.__fns = {checkResult: typeof checkResult==='function'?checkResult:null, strategyRows: typeof strategyRows==='function'?strategyRows:null, pathFor: typeof pathFor==='function'?pathFor:null};", ctx);
 const fns = ctx.__fns;
 const golden = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures", "widgets.golden.json"), "utf8"));
 let bad = 0, run = 0;
 
 function same(want, got) { return JSON.stringify(JSON.parse(JSON.stringify(got))) === JSON.stringify(want); }
 
-for (const name of ["checkResult", "strategyRows"]) {
+for (const name of ["checkResult", "strategyRows", "pathFor"]) {
   if (!fns[name]) {
     if (required.includes(name)) { bad++; console.log(`FAIL ${name} is required but not defined at top level`); }
     else console.log(`skip ${name} (not defined in this file)`);
@@ -31,13 +31,14 @@ for (const name of ["checkResult", "strategyRows"]) {
   }
   for (const c of golden[name]) {
     run++;
-    const args = name === "checkResult" ? [c.in] : c.in;
+    const args = name === "strategyRows" ? c.in : [c.in];
     let got, threw = false;
     try { got = fns[name](...args); } catch (e) { threw = true; }
     let ok;
     if (c.throws) ok = threw;
     else if (threw) ok = false;
     else if (name === "checkResult") ok = got.status === c.out.status;
+    else if (name === "pathFor") ok = same(c.out, got.map((n) => `${n.id}:${n.type}:${n.lit ? "lit" : "skip"}${n.complete ? "" : ":INCOMPLETE"}`));
     else ok = same(c.out, got);
     if (!ok) { bad++; console.log(`FAIL ${name}(${JSON.stringify(c.in)})`); }
   }

@@ -23,7 +23,7 @@ Skills for productivity and data engineering development. Lifecycle makes develo
 Editorial rows: gutter label, content right. Plain HTML. One small inline-JS widget (no libraries) with a plain no-JS fallback. Guided visuals are sandboxed iframes per the embedding decision.
 
 1. *(no label)*: the free block above
-2. **The cycle**: Start to Verdict, human steps marked. Guided visual + small clickable cycle strip (no-JS fallback: the same steps as a plain list).
+2. **The cycle**: Start to Verdict. Two scenario buttons (add a feature; new pipeline from fog) light a path through one graph of every step. Each step is tagged You / Matt Pocock skill / Our skill, in color and text, and opens a four-field walkthrough (spec #41). No-JS fallback: each scenario as a plain tagged list.
 3. **Human step vs agent step**: the core idea. A human step is a decision only you can make; `/lifecycle` runs every other step on its own and stops at the next human step with the exact next command.
 4. **How it wires Matt Pocock's skills**: Pocock's skills do the work; lifecycle navigates and adds `mindful`, `seam-lock`, `ramp`, `cycle-retro`. Guided visual.
 5. **Lifecycle**: its 5 skills, one line each. Not a long list.
