@@ -25,7 +25,8 @@
   <div class="row">
     <div class="row-body">
       <h1 class="project-title">plumber</h1>
-      <p class="project-summary">A pipeline builder making it easy to wire together a complete and scalable workflow.</p>
+      <p class="project-summary">A pipeline builder making it easy to wire together a complete and scalable workflow. 
+      </p>
       <a class="repo-link" href="https://github.com/austinbreunig/plumber">github.com/austinbreunig/plumber</a>
     </div>
   </div>
@@ -39,13 +40,17 @@
         changes, the pipeline must be changed too. 
         <p>To have a simple to use, simple to understand, 
         and reliable framework which sees the code without affecting it or being affected by it, is the 
-        main goal of plumber. To acheive this, plumber defines a common interface between the code plumber runs and plumber
+        main goal of plumber. To achieve this, plumber defines a common interface between the code plumber runs and plumber
           itself. plumber acts as a sort of flexible delivery driver, simply running your code in the order you define.</p>
 
           <p>A configuration file is used by plumber to state each phase and the order of the workflow. 
           An execution engine is defined here as well: the current options are local 
           (sequential running on local machine) and localmp (utilizing local multiprocessing partitioned on a user defined argument). 
           Added execution engines for pyspark and beam will later be added.</p>
+
+          <p>A additional skill was created to help users 
+            configure plumber for their own code (see "Setup Skill" below).
+          </p>
     </div>
   </div>
 
@@ -111,6 +116,7 @@ execution:
   <section class="row">
     <h2 class="row-label">Check before you run</h2>
     <div class="row-body">
+      <p>A check command can be used to validate the pipeline before running it.</p>
       <div class="widget" id="check">
         <ul class="widget-fallback">
           <li>good phase: PASS</li>
@@ -125,7 +131,7 @@ execution:
   <section class="row">
     <h2 class="row-label">Built with plumber</h2>
     <div class="row-body">
-      <p data-placeholder="one sentence on bap, in the author's words"><a href="../projects/bap.html">bap</a>. Text goes here. Not written yet.</p>
+      <p data-placeholder="bap"><a href="../projects/bap.html">bap:</a> a simple geoprocessing procedure used to test plumber functionality.</p>
     </div>
   </section>
 
@@ -134,7 +140,20 @@ execution:
     <div class="row-body">
       <p>PySpark and Beam engines: next, not built.</p>
     </div>
+
+  </section><section class="row">
+    <h2 class="row-label">Setup Skill</h2>
+    <div class="row-body">
+      <p>/plumber-setup</p>
+      <p>This skill was created to help users configure plumber for their own code.
+        It walks the user through a series of questions, learning about the code base,
+        asking which phases the user wants to run, and then generating a config file for the user to use with plumber.
+        It also generate the shims, making your code compatible with plumber's interface. 
+      </p>
+    </div>
   </section>
+
+
 
   <div class="row">
     <div class="row-body">
