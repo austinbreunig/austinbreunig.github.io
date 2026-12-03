@@ -25,400 +25,112 @@
   <div class="row">
     <div class="row-body">
       <h1 class="project-title">skills</h1>
-      <p class="project-summary">AI skills for productivity and data engineering development.</p>
+      <p class="project-summary">AI skills for data engineering development.</p>
       <a class="repo-link" href="https://github.com/austinbreunig/skills">github.com/austinbreunig/skills</a>
     </div>
   </div>
   <div class="row">
     <div class="row-body free-block">
       <p>To reduce the tendancy to "vibe code", I think skills in 
-        general are a great tool in steering the development process.
+        general are a great way to better control the development process.
      </p>
-    <p>These skills are split into two categories: "Development" and "Productivity".
-  </p>
-  <p>Development skills build upon Matt Pocock's skills by adding more rigorous design and code review, while expeditating the development process. 
+  <p>These skills build upon Matt Pocock's skills by adding more rigorous design and code review, while expeditating the development process. 
     The result is a more robust development workflow that reduces HITL (human in the loop) time but increases the quality of the code produced.
-  </p>
-  <p>Productivity skills focus on keeping track of day to day sessions across many different development lifecycles. 
   </p>
     </div>
   </div>
+  <section class="row">
+    <h2 class="row-label">/mindful</h2>
+    <div class="row-body">
+      <p>Cuts forced or unneeded complexity. Stays on quietly during grilling, reviews specs, tickets, or PRs.</p>
+    </div>
+    <h2 class="row-label">/seam-lock</h2>
+    <div class="row-body">
+      <p>Ensures that all tickets follow a common interface, and that the seams between tickets are well-defined and minimal.</p>
+    </div>
+    <h2 class="row-label">/human</h2>
+    <div class="row-body">
+      <p>Explains anything in plain words and pictures. Shared by both plugins.</p>
+    </div>
+    <h2 class="row-label">/ramp</h2>
+    <div class="row-body">
+      <p>Plans and builds a test harness for load testing a pipeline. Ensures stability and production quality.</p>
+    </div>
+    <h2 class="row-label">/cycle-retro</h2>
+    <div class="row-body">
+      <p>Conducts a retrospective on the development cycle, and provides a summary of what went well, what could be improved, and what should be done differently next time.</p>
+    </div>
+  </section>
   <section class="row">
     <h2 class="row-label">The /lifecycle</h2>
     <div class="row-body">
-      <p> /lifecycle wires together existing Matt Pocock skills via a structured approach.
-        The added functionality aims to apply a rigourous approach to a single cycle, but 
-        also allow for flexibility depending on the use case of the user. The point is that 
-        the user is in control of the scope of each cycle, and should apply
+      <p> /lifecycle wires together existing Matt Pocock skills and the above skills into 
+        a structured workflow. The aim is to reduce the user's intervention to a few critical decision points.
+        The user is in control of the scope of each cycle, and should apply
         software engineering principles to skillful navigate a quick and efficient development cycle.
       </p>
-      <div class="widget">
-        <div class="widget-controls" id="flow-scenarios"></div>
-        <p class="widget-out" id="flow-intro"></p>
-        <div class="flow-key" id="flow-key"></div>
-        <div class="flow" id="flow"></div>
-        <div class="flow-detail" id="flow-detail" aria-live="polite"></div>
-        <ul class="widget-fallback" id="flow-fallback">
-          <li>Add a feature to an existing project
-            <ol>
-              <li>Frame the idea (You)</li>
-              <li>Grill the idea (Matt Pocock skill)</li>
-              <li>Write the spec (Matt Pocock skill)</li>
-              <li>Mindful: the spec (Our skill)</li>
-              <li>Split into tickets (Matt Pocock skill)</li>
-              <li>Lock the seams (Our skill)</li>
-              <li>Mindful: tickets and seams (Our skill)</li>
-              <li>Spec page (Our skill)</li>
-              <li>Sign off the spec (You)</li>
-              <li>Build it (Matt Pocock skill)</li>
-              <li>Mindful: the branch (Our skill)</li>
-              <li>Simplify (Our skill)</li>
-              <li>PR description (Matt Pocock skill)</li>
-              <li>PR page (Our skill)</li>
-              <li>Sign off the PR (You)</li>
-              <li>Verdict (You)</li>
-              <li>Retro (Our skill)</li>
-            </ol>
-          </li>
-          <li>Build a new pipeline from fog
-            <ol>
-              <li>Frame the idea (You)</li>
-              <li>Chart the main map (Matt Pocock skill)</li>
-              <li>Chart the tracer map (Matt Pocock skill)</li>
-              <li>Block tracer on main (Our skill)</li>
-              <li>Walk the maps (Matt Pocock skill)</li>
-              <li>Write the spec (Matt Pocock skill)</li>
-              <li>Mindful: the spec (Our skill)</li>
-              <li>Split into tickets (Matt Pocock skill)</li>
-              <li>Lock the seams (Our skill)</li>
-              <li>Mindful: tickets and seams (Our skill)</li>
-              <li>Spec page (Our skill)</li>
-              <li>Sign off the spec (You)</li>
-              <li>Build it (Matt Pocock skill)</li>
-              <li>Mindful: the branch (Our skill)</li>
-              <li>Simplify (Our skill)</li>
-              <li>PR description (Matt Pocock skill)</li>
-              <li>PR page (Our skill)</li>
-              <li>Sign off the PR (You)</li>
-              <li>Plan the ramp (Our skill)</li>
-              <li>Walk the ramp map (Matt Pocock skill)</li>
-              <li>Run the ramp (Our skill)</li>
-              <li>Ramp page (Our skill)</li>
-              <li>Verdict (You)</li>
-              <li>Retro (Our skill)</li>
-            </ol>
-          </li>
-        </ul>
+      <p>Example: building a new pipeline from scratch, start to finish. Read it top to bottom.</p>
+      <div class="flow-key">
+        <span class="flow-tag type-you">You</span>
+        <span class="flow-tag type-pocock">Matt Pocock skill</span>
+        <span class="flow-tag type-ours">Our skill</span>
+      </div>
+      <div class="flow">
+        <div class="flow-row">
+          <p class="flow-row-label">Start</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-you"><span class="flow-node-name">Frame the idea</span><span class="flow-node-tag">You</span></li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <p class="flow-row-label">Planning & Design (manual): Each map consists of several tickets ranging from research, design scoping, to prototyping</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-pocock"><span class="flow-node-name">Chart the main map - Core Algorithms</span><span class="flow-node-tag">/wayfinder</span></li>
+            <li class="flow-node type-pocock"><span class="flow-node-name">Chart the tracer map - Pipeline Interface</span><span class="flow-node-tag">/wayfinder</span></li>
+            <li class="flow-node type-pocock"><span class="flow-node-name">Walk the maps: Fulfill each ticket</span><span class="flow-node-tag">/wayfinder</span></li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <p class="flow-row-label">Spec chain (automated): Hardens the results of the previous step, ensuring the spec is well-defined, in-scope, and reduced to the minimum viable product</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-pocock"><span class="flow-node-name">Write the spec</span><span class="flow-node-tag">/to-spec</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Simplify the spec</span><span class="flow-node-tag">/mindful</span></li>
+            <li class="flow-node type-pocock"><span class="flow-node-name">Split into tickets</span><span class="flow-node-tag">/to-tickets</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Ensure implementation follows a common interface</span><span class="flow-node-tag">/seam-lock</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Simplify the tickets and seams</span><span class="flow-node-tag">/mindful</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Spec page: Human-readable format - highly visual</span><span class="flow-node-tag">/human</span></li>
+            <li class="flow-node type-you"><span class="flow-node-name">Sign off the spec</span><span class="flow-node-tag">You</span></li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <p class="flow-row-label">Build chain (automated): Implement each ticket in parallel, conduct an adversarial review, and publish a PR</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-pocock"><span class="flow-node-name">Build it</span><span class="flow-node-tag">/implement-spec</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Review coding standards and reduce complexity</span><span class="flow-node-tag">/mindful</span></li>
+            <li class="flow-node type-pocock"><span class="flow-node-name">Draft PR: human-readable format PR body</span><span class="flow-node-tag">/pr</span></li>
+            <li class="flow-node type-pocock"><span class="flow-node-name">Adversarial review</span><span class="flow-node-tag">/code-review</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">PR page: Human-readable format - highly visual</span><span class="flow-node-tag">/human</span></li>
+            <li class="flow-node type-you"><span class="flow-node-name">Sign off the PR</span><span class="flow-node-tag">You</span></li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <p class="flow-row-label">Ramp Testing: Load testing on pipeline to ensure stability and production quality</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-pocock"><span class="flow-node-name">Walk the ramp map: Design and scope the testing requirements</span><span class="flow-node-tag">/wayfinder</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Run the ramp</span><span class="flow-node-tag">/ramp</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Ramp page: Human-readable format - highly visual</span><span class="flow-node-tag">/human</span></li>
+          </ol>
+        </div>
+        <div class="flow-row">
+          <p class="flow-row-label">Verdict</p>
+          <ol class="flow-nodes">
+            <li class="flow-node type-you"><span class="flow-node-name">Verdict</span><span class="flow-node-tag">You</span></li>
+            <li class="flow-node type-ours"><span class="flow-node-name">Retro</span><span class="flow-node-tag">/cycle-retro</span></li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
-  <section class="row">
-    <h2 class="row-label">Human step vs agent step</h2>
-    <div class="row-body">
-      <p>A human step is a decision only you can make. <code>/lifecycle</code> runs every other step on its own, and stops at the next human step with the exact next command.</p>
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">How it wires Matt Pocock's skills</h2>
-    <div class="row-body">
-      <p>Matt Pocock's skills do the work. Lifecycle navigates between them and adds <code>mindful</code>, <code>seam-lock</code>, <code>ramp</code> and <code>cycle-retro</code>.</p>
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">Lifecycle</h2>
-    <div class="row-body">
-      <p data-placeholder="one line each for lifecycle's 5 skills: /lifecycle, mindful, seam-lock, ramp, cycle-retro">One line each goes here. Not written yet.</p>
-      <div class="pair">
-        <div class="pair-item media" data-placeholder="screenshot: a /lifecycle run stopping at a human step, showing the next-command line. No private repo names, paths or ticket titles may be visible"></div>
-        <div class="pair-item media" data-placeholder="screenshot: a /brief output. No private repo names, paths or ticket titles may be visible"></div>
-      </div>
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">Productivity</h2>
-    <div class="row-body">
-      <p data-placeholder="one line each for /hq, /brief, /eod, /jot">One line each goes here. Not written yet.</p>
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">Human</h2>
-    <div class="row-body">
-      <p><code>/human</code>: explains anything in plain words and pictures. Shared by both plugins.</p>
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">What it built</h2>
-    <div class="row-body">
-      <!-- links:built -->
-      <p><a href="../projects/plumber.html">plumber</a></p>
-      <p><a href="../projects/maply.html">maply</a></p>
-      <p><a href="../projects/bap.html">bap</a></p>
-      <!-- /links:built -->
-    </div>
-  </section>
-  <section class="row">
-    <h2 class="row-label">Status</h2>
-    <div class="row-body">
-      <p class="status-line">Every merge to <code>main</code> is a release. There are no version numbers. Tested with mattpocock-skills 1.3.1.</p>
-      <p>Built on <a href="https://github.com/mattpocock/skills">Matt Pocock's skills</a>. Install steps are in the <a href="https://github.com/austinbreunig/skills#readme">README</a>.</p>
-    </div>
-  </section>
-  <div class="row">
-    <div class="row-body">
-      <a class="button" href="https://github.com/austinbreunig/skills">View on GitHub</a>
-    </div>
-  </div>
 </main>
-<script>
-var TYPES = {you: "You", pocock: "Matt Pocock skill", ours: "Our skill"};
-var ROWS = ["Start", "Route", "Spec chain", "Build chain", "Ramp tail", "Verdict"];
-var SCENARIOS = {
-  feature: {
-    key: "f",
-    label: "Add a feature to an existing project",
-    intro: "Example: add H3 hex binning to parcel-tool, an existing parcel-analysis tool. The way is clear, so no map and no ramp. All names and numbers are made up."
-  },
-  pipeline: {
-    key: "p",
-    label: "Build a new pipeline from fog",
-    intro: "Example: a new pipeline that turns raw GPS tracks into a road-speed layer. The way is foggy, so it uses maps, a tracer and a ramp. All names and numbers are made up."
-  }
-};
-var NO_SAY = "Nothing to type. /lifecycle runs this step on its own.";
-
-// Every step, in order. "in": f = feature scenario, p = pipeline scenario.
-// A field can be one string, or {feature: "...", pipeline: "..."} when the example differs.
-var STEPS = [
-  {id: "start", name: "Frame the idea", row: "Start", type: "you", human: true, in: "fp",
-    say: {
-      feature: "/lifecycle\nAdd H3 hex binning to parcel-tool. A user passes a resolution and gets parcel counts per hex. The way is clear, so grill. No ramp.",
-      pipeline: "/lifecycle\nBuild a pipeline that turns raw GPS tracks into a road-speed layer. I can't see the way yet, so use a map. I want a ramp."
-    },
-    does: "Lifecycle asks three things: the destination, the route (map or grill) and whether you need a ramp. It saves your answers in a small state file.",
-    sees: "A state file with Destination, Route and Ramp filled in.",
-    stop: {feature: "Next: /grill-with-docs", pipeline: "Next: /wayfinder   (destination: one spec for the road-speed pipeline)"}},
-  {id: "grill", name: "Grill the idea", row: "Route", type: "pocock", human: true, in: "f",
-    say: "/grill-with-docs",
-    does: "Claude asks one question at a time: which hex sizes, what happens to parcels on a hex edge, what the output looks like. Your answers go into the project's docs.",
-    sees: "New terms in the glossary and a short decision record. No code yet.",
-    stop: "Next: /to-spec   (same session)"},
-  {id: "map-main", name: "Chart the main map", row: "Route", type: "pocock", human: true, in: "p",
-    say: "/wayfinder\nDestination: one spec that reaches the road-speed pipeline.",
-    does: "Use a map when you can't see the way yet. A wayfinder map lists what you know, what you have decided and what is still fog. It is one issue with a child ticket for each open question.",
-    sees: "Map issue #3, with tickets like \"pick a map-matching method\".",
-    stop: "Next: /wayfinder   (chart the tracer map)"},
-  {id: "map-tracer", name: "Chart the tracer map", row: "Route", type: "pocock", human: true, in: "p",
-    say: "/wayfinder\nDestination: the thinnest end-to-end pipeline, with one entry point, one input and one output.",
-    does: "A tracer is a bare-bones version that runs from start to finish. Building it early shows where the real problems are.",
-    sees: "A second map issue, #4.",
-    stop: "Next: /lifecycle"},
-  {id: "block", name: "Block tracer on main", row: "Route", type: "ours", human: false, in: "p",
-    does: "Finds tracer tickets that wait on a decision from the main map and adds \"blocked by\" links. This sets the order you walk the maps in.",
-    sees: "A \"Lifecycle blocking\" comment on the tracer map that lists each link and why."},
-  {id: "walk", name: "Walk the maps", row: "Route", type: "pocock", human: true, in: "p",
-    say: "/wayfinder 4\n(then /wayfinder 3, one session each)",
-    does: "Each session settles one ticket: a bit of research, a throwaway prototype or a grilling. You repeat until the map reaches its destination.",
-    sees: "Tickets closed and the map's decisions filled in.",
-    stop: "Next: /to-spec 4   (when the tracer map is done)"},
-  {id: "to-spec", name: "Write the spec", row: "Route", type: "pocock", human: true, in: "fp",
-    say: {feature: "/to-spec", pipeline: "/to-spec 4"},
-    does: "Turns what you settled into one spec: the problem, user stories, decisions, tests and what is out of scope. You confirm the test seams first.",
-    sees: {feature: "Spec issue #12, labeled ready-for-agent.", pipeline: "Tracer spec #9. The main map gets its own spec later."},
-    stop: "Next: /lifecycle   (agents take over from here)"},
-  {id: "mindful-spec", name: "Mindful: the spec", row: "Spec chain", type: "ours", human: false, in: "fp",
-    does: {
-      feature: "Looks for forced or needless complexity and cuts it. Example: it drops a \"configurable hex shape\" option that nobody asked for.",
-      pipeline: "Looks for forced or needless complexity and cuts it. Example: it drops a retry queue the tracer does not need yet."
-    },
-    sees: "Label lifecycle:simplified and a \"Mindful review\" comment on the spec."},
-  {id: "to-tickets", name: "Split into tickets", row: "Spec chain", type: "pocock", human: false, in: "fp",
-    does: "Splits the spec into small tickets that can be built one at a time, in a safe order.",
-    sees: {
-      feature: "Tickets #13 to #16: binning function, command-line flag, docs, tests.",
-      pipeline: "Tickets #10 to #14: read tracks, match to roads, compute speed, write the layer, one entry point."
-    }},
-  {id: "seam-lock", name: "Lock the seams", row: "Spec chain", type: "ours", human: false, in: "fp",
-    does: "Commits the agreed contracts, stubs and test fixtures first, so tickets can't drift apart. Then a second agent tries to break the split.",
-    sees: "Each ticket gets a Seams section. Label lifecycle:seams-locked."},
-  {id: "mindful-seams", name: "Mindful: tickets and seams", row: "Spec chain", type: "ours", human: false, in: "fp",
-    does: "A second cut, now on the tickets and seams. It merges tickets that are really one change.",
-    sees: "A newer \"Mindful review\" comment on the spec."},
-  {id: "spec-page", name: "Spec page", row: "Spec chain", type: "ours", human: false, in: "fp",
-    does: "The human skill writes a plain-language page of the spec, its tickets and the cuts, so you can sign off without reading raw issues.",
-    sees: "A spec page saved in the project's lifecycle folder."},
-  {id: "spec-signoff", name: "Sign off the spec", row: "Spec chain", type: "you", human: true, in: "fp",
-    say: "Read the page. Reply \"signed off\", or say what to change.",
-    does: "This is your first gate. No code is written until you say yes.",
-    sees: "Label lifecycle:spec-signed-off.",
-    stop: {feature: "Next: /implement 12   (clear the session first)", pipeline: "Next: /implement 9   (clear the session first)"}},
-  {id: "implement", name: "Build it", row: "Build chain", type: "pocock", human: true, in: "fp",
-    say: {feature: "/implement 12   (in a fresh session)", pipeline: "/implement 9   (in a fresh session)"},
-    does: "Builds each ticket test-first, reviews the work and commits it.",
-    sees: "A pull request on an integration branch, with every ticket closed.",
-    stop: "Next: /lifecycle"},
-  {id: "mindful-branch", name: "Mindful: the branch", row: "Build chain", type: "ours", human: false, in: "fp",
-    does: "Reviews the built code for needless parts. Example: it removes a helper that is only used once.",
-    sees: "A \"Mindful review\" comment on the pull request."},
-  {id: "simplify", name: "Simplify", row: "Build chain", type: "ours", human: false, in: "fp",
-    does: "Runs Claude Code's /simplify on the branch to reuse code and tidy up. Lifecycle runs it and reports what changed.",
-    sees: "A \"Simplify pass\" comment listing its commits, or \"nothing to change\"."},
-  {id: "pr-desc", name: "PR description", row: "Build chain", type: "pocock", human: false, in: "fp",
-    does: "Rewrites the pull request text so a reviewer sees what changed and why.",
-    sees: "A clear pull request description."},
-  {id: "pr-page", name: "PR page", row: "Build chain", type: "ours", human: false, in: "fp",
-    does: "Writes a plain page that explains the pull request, with pictures where they help, and links it from the description.",
-    sees: "A PR page linked from the pull request. Label lifecycle:explained."},
-  {id: "pr-signoff", name: "Sign off the PR", row: "Build chain", type: "you", human: true, in: "fp",
-    say: "Read the page and the diff. Reply \"signed off\", or say what to change.",
-    does: "This is your second gate. Merge only when you are happy.",
-    sees: "Label lifecycle:reviewed.",
-    stop: {feature: "Next: decide the Verdict (ship, continue, re-shape or kill)", pipeline: "Next: /lifecycle   (it plans the ramp)"}},
-  {id: "ramp-plan", name: "Plan the ramp", row: "Ramp tail", type: "ours", human: false, in: "p",
-    does: "Charts a map for pressure-testing the built pipeline: bigger inputs, bad data and a break-it pass.",
-    sees: "A ramp map issue, #15."},
-  {id: "ramp-walk", name: "Walk the ramp map", row: "Ramp tail", type: "pocock", human: true, in: "p",
-    say: "/wayfinder 15\n(then /to-spec 15)",
-    does: "You settle the levels (10 tracks, 10,000, 1 million) and what counts as a pass.",
-    sees: "A ramp harness spec, which goes through the same spec and build steps.",
-    stop: "Next: /wayfinder 15"},
-  {id: "ramp-run", name: "Run the ramp", row: "Ramp tail", type: "ours", human: false, in: "p",
-    does: "Runs the harness level by level. Small fixes are made on the spot. If a level needs your eyes, it opens a ticket and waits for you.",
-    sees: "RAMP.md: \"holds to 100,000 tracks, slows at 1 million, breaks at 5 million because of memory\"."},
-  {id: "ramp-page", name: "Ramp page", row: "Ramp tail", type: "ours", human: false, in: "p",
-    does: "Turns RAMP.md into a plain page you can read in two minutes.",
-    sees: "The ramp page. Label lifecycle:ramped."},
-  {id: "verdict", name: "Verdict", row: "Verdict", type: "you", human: true, in: "fp",
-    say: "Choose: ship, continue, re-shape or kill.",
-    does: "You decide from the pull request, the ramp (if any) and your own sense of value. Lifecycle records it. Continue or re-shape starts cycle 2.",
-    sees: "Label lifecycle:verdict-continue and a decision record.",
-    stop: "Next: /lifecycle:cycle-retro   (optional), or /lifecycle to start cycle 2"},
-  {id: "retro", name: "Retro", row: "Verdict", type: "ours", human: false, in: "fp",
-    does: "Looks back over the cycle for wasted steps and wrong defaults, and proposes edits to the skills.",
-    sees: "A retro file with concrete edits."}
-];
-
-function pick(value, scenario) {
-  return typeof value === "string" || value === undefined ? value : value[scenario];
-}
-
-function stepFields(step, scenario) {
-  return {
-    say: pick(step.say, scenario) || NO_SAY,
-    does: pick(step.does, scenario),
-    sees: pick(step.sees, scenario),
-    stop: pick(step.stop, scenario)
-  };
-}
-
-function isComplete(step, scenario) {
-  var f = stepFields(step, scenario);
-  return Boolean(TYPES[step.type] && f.say && f.does && f.sees && (!step.human || f.stop));
-}
-
-// The whole graph for one scenario: every step, lit if the scenario uses it.
-function pathFor(scenario) {
-  if (!SCENARIOS[scenario]) throw new Error("unknown scenario: " + scenario);
-  var key = SCENARIOS[scenario].key;
-  return STEPS.map(function (step) {
-    var lit = step.in.indexOf(key) !== -1;
-    return {id: step.id, name: step.name, row: step.row, type: step.type, human: step.human,
-      lit: lit, complete: !lit || isComplete(step, scenario)};
-  });
-}
-
-function tagText(node) {
-  return TYPES[node.type] + (node.human && node.type !== "you" ? " (you run it)" : "");
-}
-
-function el(tag, className, text) {
-  var e = document.createElement(tag);
-  if (className) e.className = className;
-  if (text) e.textContent = text;
-  return e;
-}
-
-function showDetail(box, scenario, node) {
-  var step = STEPS.filter(function (s) { return s.id === node.id; })[0];
-  var f = stepFields(step, scenario);
-  box.textContent = "";
-  box.appendChild(el("h3", "", node.name));
-  box.appendChild(el("p", "flow-tag type-" + node.type, tagText(node) + (node.human ? ", a human step" : ", runs on its own")));
-  [["What you type or say", f.say, true], ["What happens", f.does], ["What you see after", f.sees], ["Where it stops", f.stop, true]].forEach(function (row) {
-    if (!row[1]) return;
-    box.appendChild(el("p", "", row[0]));
-    if (row[2]) {
-      var pre = el("pre", "code-block");
-      pre.appendChild(el("code", "", row[1]));
-      box.appendChild(pre);
-    } else {
-      box.appendChild(el("p", "", row[1]));
-    }
-  });
-}
-
-function showKey(key) {
-  Object.keys(TYPES).forEach(function (type) {
-    key.appendChild(el("span", "flow-tag type-" + type, TYPES[type]));
-  });
-}
-
-function showScenario(scenario, graph, intro, detail) {
-  var nodes = pathFor(scenario);
-  intro.textContent = SCENARIOS[scenario].intro + " Click a lit step to see it.";
-  graph.textContent = "";
-  detail.textContent = "";
-  var buttons = {};
-  ROWS.forEach(function (row) {
-    var group = el("div", "flow-row");
-    group.appendChild(el("p", "flow-row-label", row));
-    var list = el("div", "flow-nodes");
-    nodes.filter(function (n) { return n.row === row; }).forEach(function (node) {
-      var b = el("button", "flow-node type-" + node.type + (node.lit ? "" : " is-skipped"));
-      b.type = "button";
-      b.setAttribute("aria-pressed", "false");
-      b.appendChild(el("span", "flow-node-name", node.name));
-      b.appendChild(el("span", "flow-node-tag", node.lit ? tagText(node) : "Skipped: " + tagText(node)));
-      if (node.lit) {
-        b.addEventListener("click", function () {
-          Object.keys(buttons).forEach(function (id) { buttons[id].setAttribute("aria-pressed", "false"); });
-          b.setAttribute("aria-pressed", "true");
-          showDetail(detail, scenario, node);
-        });
-      } else {
-        b.setAttribute("aria-disabled", "true");
-      }
-      buttons[node.id] = b;
-      list.appendChild(b);
-    });
-    group.appendChild(list);
-    graph.appendChild(group);
-  });
-}
-
-function showWidget() {
-  var controls = document.getElementById("flow-scenarios");
-  var graph = document.getElementById("flow");
-  var intro = document.getElementById("flow-intro");
-  var detail = document.getElementById("flow-detail");
-  var picks = [];
-  Object.keys(SCENARIOS).forEach(function (scenario) {
-    var b = el("button", "", SCENARIOS[scenario].label);
-    b.type = "button";
-    b.setAttribute("aria-pressed", "false");
-    b.addEventListener("click", function () {
-      picks.forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
-      b.setAttribute("aria-pressed", "true");
-      showScenario(scenario, graph, intro, detail);
-    });
-    picks.push(b);
-    controls.appendChild(b);
-  });
-  showKey(document.getElementById("flow-key"));
-  picks[0].click();
-  document.getElementById("flow-fallback").hidden = true;
-}
-
-if (typeof document !== "undefined") showWidget();
-</script>
 </body>
 </html>
