@@ -57,8 +57,7 @@
   <section class="row">
     <h2 class="row-label">How it works</h2>
     <div class="row-body">
-      <p>Density-based clustering is used here for its ability to grow
-        in any direction allowing for irregular shaped clusters to occur. This results in a more accurate representation of reality.
+      <p>Density-based clustering is used here for its ability to grow in any direction, allowing for irregularly shaped clusters to occur. This results in a more accurate representation of reality.
       </p>
     </div>
   </section>
@@ -88,12 +87,12 @@
     <div class="row-body">
       <p>To form a boundary around each cluster, the first step is to 
         union all polygons together into a single geometry. If they are coincident, most of the work is already done.
-        These simply can be dissolved into a single polygon. If they are not coincident, 
-        in other words, there is small gaps between the polygons, the union
+        These can simply be dissolved into a single polygon. If they are not coincident, 
+        in other words, there are small gaps between the polygons, the union
         will create multi-polygons. To build the wrap around the multi-polygon, I used a reverse-buffer. This is 
         simply two buffers, one to grow the cluster and one to shrink it back down (using mitre to create orthogonal angles). 
         An area threshold is used to assess the quality of the boundary. This is used to ensure the boundary 
-        does not introduce too much artifical space around the cluster.
+        does not introduce too much artificial space around the cluster.
       </p>
       <figure class="visual" data-visual="bap-boundary">
         <div class="visual-bar">

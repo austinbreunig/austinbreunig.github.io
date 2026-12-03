@@ -26,7 +26,7 @@
     <div class="row-body">
       <h1 class="project-title">conservation-dashboard</h1>
       <p class="project-summary">Web map showing weekly moose sightings in Boulder County
-        using Google Cloud Run/Service, Duckdb, and Streamlit.</p>
+        using Google Cloud Run/Service, DuckDB, and Streamlit.</p>
       </p>
       <a class="repo-link" href="https://github.com/austinbreunig/conservation-dashboard">github.com/austinbreunig/conservation-dashboard</a>
     </div>
@@ -39,7 +39,7 @@
         the infrastructure to host the dashboard. 
       </p>
       <p data-placeholder="free block">Moose are a common and beloved wild animal in Boulder County, Colorado.
-        I thought it would be fun to synthetically populate random moose sighting across the county
+        I thought it would be fun to synthetically populate random moose sightings across the county
         and visualize potential conservation areas for maintaining and restoring critical moose habitats.
       </p>
       <p data-placeholder="free block">I applied a grid overlay which introduces a scoring system 
@@ -63,7 +63,7 @@
       </div>
       <p>Every 500 m square on the map gets a score from 1 to 10. A higher score means a better place to protect moose habitat.</p>
       <p>A square needs at least one moose sighting to be scored. Without one, it is left blank, because nothing is known about it.</p>
-      <p>The number of sightings sets the size of the score. Five or more sightings counts as the most; extra sightings add nothing.
+      <p>The number of sightings sets the size of the score. Five or more sightings count as the most; extra sightings add nothing.
         Then the score rises when the square is close to four things: critical habitat, a wildlife corridor, a trail, and a road.
         Every square with sightings starts with a 40% base. Habitat and corridors add up to 20% each, trails up to 15%, and roads up to 5%.
         The closer the square is, the more it adds. Past 1,500 m for habitat and corridors, or 800 m for trails and roads, it adds nothing.</p>
@@ -118,8 +118,7 @@
       <p data-placeholder="architectural decisions in the author's words">The most important decision that
         I made up front was that I didn't want to manage a server. Cloud Run runs the entire pipeline and
         serves the dashboard as soon as it is requested. If traffic stops, after a few minutes it's designed to
-        shut down. This effectively kept the cost of maintaining the dashboard close to zero;
-        the only cost being GCS storage and the pipeline job, which takes a handful of seconds to run.
+        shut down. This effectively kept the cost of maintaining the dashboard close to zero. The only costs are GCS storage and the pipeline job, which takes a handful of seconds to run.
       </p>
     </div>
   </section>
@@ -127,9 +126,9 @@
   <section class="row">
     <h2 class="row-label">Status</h2>
     <div class="row-body">
-      <p class="status-line" data-placeholder="status text">Currently the map has
+      <p class="status-line" data-placeholder="status text">Currently, the map has
         no interactivity, but I plan to add scoring information to each grid cell as a popup,
-        and labeling to each of the six layers from Boulder County. 
+        and labels to each of the six layers from Boulder County. 
       </p>
     </div>
   </section>
